@@ -135,7 +135,26 @@
 
       .hud-controls {
         pointer-events: auto;
+        display: grid;
+        justify-items: end;
+        gap: 6px;
       }
+
+      .croc-support {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        min-height: 38px;
+        padding: 0 12px;
+        border: 1px solid #8adea84d;
+        border-radius: 6px;
+        color: #d4efdc;
+        background: #0e1915ed;
+        font-size: 12px;
+        text-decoration: none;
+      }
+      .croc-support:hover { background: #19362a; }
+      .croc-support:focus-visible { outline: 2px solid #d4efdc; outline-offset: 3px; }
 
       #quality-selector {
         background: rgba(14, 25, 21, 0.85);
