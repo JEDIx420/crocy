@@ -59,7 +59,7 @@ export class UIManager {
           <option value="medium">Quality: Medium</option>
           <option value="low">Quality: Low</option>
         </select>
-        <a class="croc-support" href="https://buymeacoffee.com/jayanand" target="_blank" rel="noopener noreferrer">Buy me a coffee <span aria-hidden="true">↗</span></a>
+        <a class="croc-support" href="https://buymeachai.in/jayanand.jayakumar" target="_blank" rel="noopener noreferrer">Buy Me a chai <span aria-hidden="true">↗</span></a>
       </div>
     `;
 
